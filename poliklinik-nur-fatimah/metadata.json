@@ -1,0 +1,7 @@
+{
+  "name": "Poliklinik Nur Fatimah",
+  "description": "Professional and compassionate healthcare services in Malaysia. General practice, panel services, and medical check-ups.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
